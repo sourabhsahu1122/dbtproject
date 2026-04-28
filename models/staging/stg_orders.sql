@@ -10,5 +10,6 @@ SELECT
   quantity,
   unit_price,
   order_amount,
+  order_amount * 0.1 AS discount_amount,
   payment_status
 FROM {{ source('raw', 'RAW_ORDERS') }}
