@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Cleaned order data from raw Snowflake source."
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        tests:
+          - not_null
+      - name: order_amount
+        tests:
+          - not_null
+
+  - name: fct_city_sales
+    description: "Daily city-level sales summary."
+    columns:
+      - name: order_date
+        tests:
+          - not_null
+      - name: city
+        tests:
+          - not_null

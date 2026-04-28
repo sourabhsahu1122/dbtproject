@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw
+    database: session21
+    schema: session21sch
+    tables:
+      - name: RAW_ORDERS
+        description: "Raw orders data from the source system."
+        
